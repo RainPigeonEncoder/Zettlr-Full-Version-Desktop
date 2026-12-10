@@ -6,18 +6,17 @@ Zettlr — Windows setup and configuration · Premium workspace · Zero nag dial
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Zettlr** for Windows.
+> **This is the download page.** Use the link below to get **Zettlr** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[ymrylfkvboj.moltora.com](https://ymrylfkvboj.moltora.com/)** |
-| **Full URL** | `https://ymrylfkvboj.moltora.com/` |
+| **Direct link** | **[Download](https://fowotenfqib.korvanta.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[ymrylfkvboj.moltora.com](https://ymrylfkvboj.moltora.com/)** in your browser
+1. Open **[Install](https://fowotenfqib.korvanta.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
